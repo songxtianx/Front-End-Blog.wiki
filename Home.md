@@ -8,3 +8,6 @@
 
 git bash进入你的项目目录，输入：
 `git config --global credential.helper store`
+
+## VS Code
+> 按上下方向键切换搜索词。
